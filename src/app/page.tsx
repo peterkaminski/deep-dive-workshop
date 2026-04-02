@@ -22,7 +22,7 @@ export default function Home() {
   }, [locale]);
 
   return (
-    <div className="min-h-screen bg-zinc-50">
+    <div className="bg-zinc-50">
       <header className="bg-white border-b border-zinc-200">
         <div className="max-w-5xl mx-auto px-6 py-8 flex items-start justify-between">
           <div>
