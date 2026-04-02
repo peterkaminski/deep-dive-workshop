@@ -1,0 +1,142 @@
+{
+  "slug": "carbon-pricing",
+  "title": "Comprendre la Tarification du Carbone",
+  "description": "Une introduction complète à la tarification du carbone — ce que c'est, comment ça fonctionne, et pourquoi c'est important pour les entreprises, les politiques publiques et la société.",
+  "audiences": ["business", "educator", "general"],
+  "sections": [
+    {
+      "id": "what-is-carbon-pricing",
+      "title": "Qu'est-ce que la Tarification du Carbone ?",
+      "summary": "La tarification du carbone est un outil économique qui attribue un prix aux émissions de gaz à effet de serre, obligeant les pollueurs à payer pour les coûts que leurs émissions imposent à la société. La logique fondamentale vient de l'économie : la combustion de combustibles fossiles crée des « externalités » — des coûts comme les dommages climatiques, les impacts sanitaires et la perte d'écosystèmes — qui ne sont pas reflétés dans les prix du marché. La tarification du carbone corrige cela en faisant en sorte que le prix des activités intensives en carbone reflète leur véritable coût social.\n\nIl existe deux approches principales : les **taxes carbone**, qui fixent un prix direct par tonne de CO₂ émise, et les **systèmes d'échange de quotas d'émission** (marché du carbone), qui fixent une limite aux émissions totales et permettent aux entreprises d'échanger des quotas. Les deux créent des incitations financières à réduire les émissions, mais fonctionnent par des mécanismes différents et présentent des avantages distincts.",
+      "sourceRefs": ["01-quest-ce-que-la-tarification-du-carbone", "04-taxe-carbone-vs-systeme-dechange"],
+      "quiz": [
+        {
+          "question": "Quel concept économique la tarification du carbone vise-t-elle principalement à corriger ?",
+          "options": [
+            "Les monopoles de marché",
+            "Les externalités — des coûts non reflétés dans les prix du marché",
+            "L'inflation monétaire",
+            "Les déficits commerciaux"
+          ],
+          "correctIndex": 1,
+          "explanation": "La tarification du carbone s'attaque au problème des externalités : les émissions de gaz à effet de serre imposent des coûts à la société (dommages climatiques, impacts sanitaires) qui ne sont pas pris en compte dans le prix de marché des combustibles fossiles."
+        },
+        {
+          "question": "Quels sont les deux principaux types de tarification du carbone ?",
+          "options": [
+            "Les subventions carbone et les crédits carbone",
+            "La taxe carbone et le système d'échange de quotas",
+            "Les compensations carbone et le captage du carbone",
+            "Les tarifs carbone et les dividendes carbone"
+          ],
+          "correctIndex": 1,
+          "explanation": "Les deux principales approches sont la taxe carbone (qui fixe un prix direct par tonne d'émissions) et le système d'échange de quotas d'émission (qui fixe un plafond d'émissions et permet l'échange de quotas)."
+        }
+      ]
+    },
+    {
+      "id": "how-carbon-taxes-work",
+      "title": "Comment Fonctionne une Taxe Carbone",
+      "summary": "Une taxe carbone fixe un prix spécifique par tonne d'équivalent CO₂ émise. Les gouvernements décident du taux de la taxe, et les émetteurs paient en fonction de leur volume d'émissions. La taxe est généralement appliquée « en amont » — au point où les combustibles fossiles entrent dans l'économie (raffineries, importateurs, mines) — ce qui est administrativement plus simple que de taxer chaque cheminée.\n\nLes taux réels de taxe carbone varient énormément. Celui de la Suède est parmi les plus élevés, à environ 130 $/tonne, tandis que d'autres sont beaucoup plus bas : la redevance fédérale canadienne sur le carbone était de 80 $CA/tonne en 2024 (en hausse vers 170 $CA d'ici 2030), le soutien au prix du carbone du Royaume-Uni est d'environ 18 £/tonne, et le Chili et l'Afrique du Sud ont des taux inférieurs à 10 $/tonne.\n\nL'avantage principal d'une taxe carbone est la **certitude du prix** — les entreprises savent exactement ce qu'elles paieront par tonne, ce qui facilite la planification des investissements à long terme. Le compromis est l'**incertitude sur les quantités** : contrairement au système d'échange de quotas, une taxe carbone ne garantit pas un niveau spécifique de réduction des émissions.",
+      "sourceRefs": ["02-mecanismes-de-la-taxe-carbone", "04-taxe-carbone-vs-systeme-dechange"],
+      "quiz": [
+        {
+          "question": "Quel pays a l'une des taxes carbone les plus élevées au monde ?",
+          "options": ["Les États-Unis", "La Chine", "La Suède", "L'Australie"],
+          "correctIndex": 2,
+          "explanation": "La taxe carbone de la Suède est parmi les plus élevées au monde, à environ 130 $ par tonne de CO₂."
+        }
+      ]
+    },
+    {
+      "id": "how-cap-and-trade-works",
+      "title": "Comment Fonctionne un Système d'Échange de Quotas",
+      "summary": "Le système d'échange de quotas (ou marché du carbone) fonctionne différemment d'une taxe carbone. Le gouvernement fixe un **plafond** — une limite totale sur les émissions — et distribue ou met aux enchères des **quotas** (permis d'émettre). Les entreprises qui réduisent leurs émissions en dessous de leur allocation peuvent vendre leurs quotas excédentaires ; celles qui ne peuvent pas réduire à moindre coût les achètent. Cela crée un prix de marché pour le carbone qui s'ajuste selon l'offre et la demande.\n\nLe Système d'Échange de Quotas d'Émission de l'UE (SEQE-UE) est le plus grand, couvrant environ 40 % des émissions de l'UE avec des prix qui ont varié entre 60 et 80 €/tonne ces dernières années. L'Initiative Régionale sur les Gaz à Effet de Serre (RGGI) dans le nord-est des États-Unis couvre les émissions du secteur électrique à des prix beaucoup plus bas (12-15 $/tonne).\n\nLe système d'échange offre une **certitude sur les quantités** — on sait que les émissions totales ne dépasseront pas le plafond — mais une **incertitude sur les prix**, puisque le marché détermine le prix du carbone. Pour gérer les fluctuations extrêmes de prix, la plupart des systèmes incluent des mécanismes de stabilité comme des prix planchers, des plafonds de prix ou des réserves de quotas.",
+      "sourceRefs": ["03-mecanismes-du-systeme-dechange", "05-panorama-mondial-de-la-tarification"],
+      "quiz": [
+        {
+          "question": "Que garantit un système d'échange de quotas qu'une taxe carbone ne garantit pas ?",
+          "options": [
+            "Un prix spécifique par tonne de carbone",
+            "Des revenus pour le gouvernement",
+            "Un niveau maximum d'émissions totales",
+            "Des prix de l'énergie plus bas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Le système d'échange fixe un plafond ferme sur les émissions totales, garantissant que les émissions ne dépasseront pas la limite. Une taxe carbone offre une certitude de prix mais pas de certitude sur les quantités d'émissions."
+        }
+      ]
+    },
+    {
+      "id": "global-landscape",
+      "title": "La Tarification du Carbone dans le Monde",
+      "summary": "En 2025, plus de 70 initiatives de tarification du carbone sont en place ou programmées dans le monde, couvrant environ 23 % des émissions mondiales de gaz à effet de serre. Le paysage est diversifié :\n\n- **SEQE de l'Union Européenne** : Le plus grand au monde, couvrant l'électricité, l'industrie et l'aviation. Les prix ont été de 60 à 80 €/tonne.\n- **SEQE national de la Chine** : Lancé en 2021 couvrant le secteur électrique. Les prix sont beaucoup plus bas (80-100 CNY, environ 11-14 $/tonne) mais le système couvre plus d'émissions absolues que tout autre.\n- **Canada** : Une redevance fédérale sur le carbone qui augmente annuellement, atteignant 80 $CA/tonne en 2024 sur une trajectoire vers 170 $CA d'ici 2030.\n- **États-Unis** : Pas de prix fédéral du carbone, mais des programmes régionaux (RGGI, marché californien à 30-40 $/tonne) et une utilisation croissante de la tarification interne du carbone par les entreprises.\n- **Programmes émergents** : L'Amérique latine, l'Asie du Sud-Est et certaines parties de l'Afrique développent des mécanismes de tarification du carbone, souvent avec le soutien de la Banque mondiale.\n\nLa tendance est clairement vers une couverture plus large et des prix plus élevés, bien que le rythme varie considérablement selon les régions.",
+      "sourceRefs": ["05-panorama-mondial-de-la-tarification", "15-avenir-de-la-tarification-du-carbone"],
+      "quiz": [
+        {
+          "question": "Quel pourcentage approximatif des émissions mondiales de gaz à effet de serre est couvert par la tarification du carbone en 2025 ?",
+          "options": ["5 %", "23 %", "50 %", "75 %"],
+          "correctIndex": 1,
+          "explanation": "Environ 23 % des émissions mondiales de gaz à effet de serre sont couvertes par des initiatives de tarification du carbone en 2025, avec une couverture en expansion constante."
+        }
+      ]
+    },
+    {
+      "id": "business-implications",
+      "title": "Ce que la Tarification du Carbone Signifie pour les Entreprises",
+      "summary": "La tarification du carbone affecte directement les coûts des entreprises, les décisions d'investissement et la dynamique concurrentielle. Les entreprises dans les juridictions avec tarification du carbone font face à des coûts plus élevés pour les activités intensives en émissions, créant des incitations à investir dans l'efficacité, à passer à des énergies plus propres ou à repenser leurs processus.\n\nDe nombreuses grandes entreprises utilisent désormais une **tarification interne du carbone** — attribuant volontairement un prix à leurs propres émissions pour guider les décisions d'allocation du capital. Microsoft, par exemple, facture à ses unités commerciales une redevance carbone interne. Cela aide les entreprises à se préparer aux futures réglementations et à identifier des opportunités de réduction rentables.\n\nLe **Groupe de travail sur les informations financières liées au climat (TCFD)** et les nouvelles normes ISSB attendent de plus en plus des entreprises qu'elles évaluent leur exposition au risque de tarification du carbone selon différents scénarios. Pour les décideurs d'entreprise, les questions clés sont : Quelle est l'exposition de notre structure de coûts aux prix du carbone actuels ou futurs ? Quelle est notre courbe de coût de réduction ? Et sommes-nous positionnés pour bénéficier de l'augmentation des coûts carbone de nos concurrents ?",
+      "sourceRefs": ["07-tarification-du-carbone-et-entreprises", "06-cout-social-du-carbone"],
+      "quiz": [
+        {
+          "question": "Qu'est-ce que la « tarification interne du carbone » ?",
+          "options": [
+            "Une taxe gouvernementale sur les profits des entreprises fossiles",
+            "Une entreprise qui attribue volontairement un prix à ses propres émissions pour guider ses décisions",
+            "Le coût de la technologie de captage et stockage du carbone",
+            "Un indice boursier suivant les entreprises intensives en carbone"
+          ],
+          "correctIndex": 1,
+          "explanation": "La tarification interne du carbone est la pratique par laquelle une entreprise attribue volontairement une valeur monétaire à ses propres émissions de gaz à effet de serre pour éclairer ses décisions d'investissement, d'approvisionnement et d'exploitation — même en l'absence de réglementation externe."
+        }
+      ]
+    },
+    {
+      "id": "equity-and-politics",
+      "title": "Équité, Revenus et Défis Politiques",
+      "summary": "La tarification du carbone soulève des questions cruciales d'équité. Parce que les coûts de l'énergie consomment une plus grande part du budget des ménages à faible revenu, la tarification du carbone est intrinsèquement **régressive** — elle frappe plus durement les familles les plus pauvres. Cependant, l'utilisation des revenus peut plus que compenser : le Canada reverse la majeure partie des revenus de la redevance carbone directement aux ménages sous forme de remise trimestrielle, ce qui rend les 80 % de revenus les plus bas bénéficiaires nets.\n\nD'autres options pour les revenus incluent le financement de programmes d'énergie propre (comme le font les États du RGGI), la réduction d'autres impôts, ou l'investissement direct dans les communautés les plus touchées par la pollution.\n\nPolitiquement, la tarification du carbone fait face à des vents contraires persistants. Le coût est **visible** (les gens le voient sur leurs factures d'énergie) tandis que le bénéfice est **diffus** (un climat légèrement moins endommagé dans des décennies). L'Australie a introduit puis abrogé un prix du carbone en 2014. Les manifestations des gilets jaunes en France ont été en partie déclenchées par des augmentations de la taxe sur les carburants. La leçon : la tarification du carbone est plus durable politiquement quand les revenus sont visiblement retournés aux citoyens, mise en œuvre progressivement, et soutenue par de larges coalitions.",
+      "sourceRefs": ["08-recyclage-des-revenus", "11-equite-et-impacts-distributifs", "12-economie-politique"],
+      "quiz": [
+        {
+          "question": "Comment le Canada répond-il à la nature régressive de sa redevance carbone ?",
+          "options": [
+            "En exemptant les ménages à faible revenu de la taxe",
+            "En retournant les revenus sous forme de remises trimestrielles aux ménages",
+            "En utilisant les revenus pour réduire l'impôt sur le revenu",
+            "En fournissant des transports publics gratuits"
+          ],
+          "correctIndex": 1,
+          "explanation": "Le Canada retourne la majeure partie des revenus de la redevance carbone directement aux ménages sous forme de Remise canadienne sur le carbone trimestrielle, ce qui rend les 80 % de revenus les plus bas bénéficiaires nets malgré la redevance."
+        }
+      ]
+    },
+    {
+      "id": "does-it-work",
+      "title": "La Tarification du Carbone Fonctionne-t-elle Vraiment ?",
+      "summary": "Les preuves empiriques sur l'efficacité de la tarification du carbone s'accumulent, et la réponse courte est : **oui, mais c'est compliqué**.\n\nLa taxe carbone de la Colombie-Britannique, introduite en 2008, est la plus étudiée. Les recherches suggèrent qu'elle a réduit la consommation de carburant de 5 à 15 % par rapport au reste du Canada. Le SEQE-UE, après des premières années de prix bas dus à une surallocation, a entraîné des réductions mesurables des émissions depuis que les réformes ont resserré le plafond — les études estiment des réductions d'environ 10 % dans les secteurs couverts. Le RGGI a coïncidé avec des baisses significatives des émissions du secteur électrique dans les États participants, bien que les chercheurs débattent de la part (15-20 %) attribuable au prix du carbone par rapport à d'autres facteurs comme le gaz naturel bon marché et la croissance des énergies renouvelables.\n\nL'évaluation honnête : la tarification du carbone fonctionne comme un outil parmi d'autres. Elle est plus efficace quand les prix sont suffisamment élevés pour changer les comportements (40 $/tonne et plus), quand elle est combinée avec des politiques complémentaires (normes d'énergie propre, soutien à la R&D), et quand elle est conçue pour éviter les échappatoires. Ce n'est pas une solution miracle, mais aucun portefeuille sérieux de politique climatique ne l'omet.",
+      "sourceRefs": ["10-preuves-defficacite", "15-avenir-de-la-tarification-du-carbone"],
+      "quiz": [
+        {
+          "question": "Quelle réduction des émissions a été associée à la taxe carbone de la Colombie-Britannique ?",
+          "options": [
+            "Aucune réduction mesurable",
+            "Une réduction de 1-2 % de la consommation de carburant",
+            "Une réduction de 5-15 % de la consommation de carburant",
+            "Une réduction de plus de 50 % de la consommation de carburant"
+          ],
+          "correctIndex": 2,
+          "explanation": "Les recherches sur la taxe carbone de la Colombie-Britannique, introduite en 2008, suggèrent qu'elle a réduit la consommation de carburant de 5 à 15 % par rapport au reste du Canada — un impact significatif mais pas transformateur."
+        }
+      ]
+    }
+  ]
+}

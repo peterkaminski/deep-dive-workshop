@@ -1,0 +1,142 @@
+{
+  "slug": "carbon-pricing",
+  "title": "Understanding Carbon Pricing",
+  "description": "A comprehensive introduction to carbon pricing — what it is, how it works, and why it matters for business, policy, and society.",
+  "audiences": ["business", "educator", "general"],
+  "sections": [
+    {
+      "id": "what-is-carbon-pricing",
+      "title": "What Is Carbon Pricing?",
+      "summary": "Carbon pricing is an economic tool that puts a price on greenhouse gas emissions, making polluters pay for the cost their emissions impose on society. The core logic comes from economics: burning fossil fuels creates \"externalities\" — costs like climate damage, health impacts, and ecosystem loss — that aren't reflected in market prices. Carbon pricing corrects this by making the price of carbon-intensive activities reflect their true social cost.\n\nThere are two main approaches: **carbon taxes**, which set a direct price per ton of CO₂ emitted, and **cap-and-trade systems** (emissions trading), which set a limit on total emissions and let companies trade allowances. Both create financial incentives to reduce emissions, but they work through different mechanisms and have different strengths.",
+      "sourceRefs": ["01-what-is-carbon-pricing", "04-carbon-tax-vs-cap-and-trade"],
+      "quiz": [
+        {
+          "question": "What economic concept does carbon pricing primarily address?",
+          "options": [
+            "Market monopolies",
+            "Externalities — costs not reflected in market prices",
+            "Currency inflation",
+            "Trade deficits"
+          ],
+          "correctIndex": 1,
+          "explanation": "Carbon pricing addresses the externality problem: greenhouse gas emissions impose costs on society (climate damage, health impacts) that aren't captured in the market price of fossil fuels."
+        },
+        {
+          "question": "What are the two main types of carbon pricing?",
+          "options": [
+            "Carbon subsidies and carbon credits",
+            "Carbon tax and cap-and-trade",
+            "Carbon offsets and carbon capture",
+            "Carbon tariffs and carbon dividends"
+          ],
+          "correctIndex": 1,
+          "explanation": "The two main approaches are carbon taxes (setting a direct price per ton of emissions) and cap-and-trade systems (setting an emissions limit and allowing trading of allowances)."
+        }
+      ]
+    },
+    {
+      "id": "how-carbon-taxes-work",
+      "title": "How Carbon Taxes Work",
+      "summary": "A carbon tax sets a specific price per ton of CO₂ equivalent emitted. Governments decide the tax rate, and emitters pay based on their emissions volume. The tax is typically applied \"upstream\" — at the point where fossil fuels enter the economy (refineries, importers, mines) — which is administratively simpler than taxing every smokestack.\n\nReal-world carbon tax rates vary enormously. Sweden's is among the highest at roughly $130/ton, while others are much lower: Canada's federal carbon charge was C$80/ton in 2024 (rising to C$170 by 2030), the UK's Carbon Price Support is around £18/ton, and Chile and South Africa have rates below $10/ton.\n\nThe key advantage of a carbon tax is **price certainty** — businesses know exactly what they'll pay per ton, which makes long-term investment planning easier. The trade-off is **quantity uncertainty**: unlike cap-and-trade, a carbon tax doesn't guarantee a specific emissions reduction level.",
+      "sourceRefs": ["02-carbon-tax-mechanics", "04-carbon-tax-vs-cap-and-trade"],
+      "quiz": [
+        {
+          "question": "Which country has one of the highest carbon tax rates in the world?",
+          "options": ["United States", "China", "Sweden", "Australia"],
+          "correctIndex": 2,
+          "explanation": "Sweden's carbon tax is among the highest globally at roughly $130 per ton of CO₂."
+        }
+      ]
+    },
+    {
+      "id": "how-cap-and-trade-works",
+      "title": "How Cap-and-Trade Works",
+      "summary": "Cap-and-trade (emissions trading) works differently from a carbon tax. The government sets a **cap** — a total limit on emissions — and distributes or auctions **allowances** (permits to emit). Companies that reduce emissions below their allocation can sell surplus allowances; companies that can't reduce cheaply enough buy them. This creates a market price for carbon that adjusts based on supply and demand.\n\nThe EU Emissions Trading System (EU ETS) is the largest, covering about 40% of EU emissions with prices that have ranged from €60–80/ton in recent years. The Regional Greenhouse Gas Initiative (RGGI) in the northeastern United States covers power-sector emissions at much lower prices ($12–15/ton).\n\nCap-and-trade provides **quantity certainty** — you know total emissions won't exceed the cap — but **price uncertainty**, since the market determines the carbon price. To manage extreme price swings, most systems include market stability mechanisms like price floors, ceilings, or allowance reserves.",
+      "sourceRefs": ["03-cap-and-trade-mechanics", "05-global-carbon-pricing-landscape"],
+      "quiz": [
+        {
+          "question": "What does 'cap-and-trade' guarantee that a carbon tax does not?",
+          "options": [
+            "A specific price per ton of carbon",
+            "Revenue for the government",
+            "A maximum level of total emissions",
+            "Lower energy prices"
+          ],
+          "correctIndex": 2,
+          "explanation": "Cap-and-trade sets a hard cap on total emissions, guaranteeing that emissions won't exceed the limit. A carbon tax provides price certainty but not emissions quantity certainty."
+        }
+      ]
+    },
+    {
+      "id": "global-landscape",
+      "title": "Carbon Pricing Around the World",
+      "summary": "As of 2025, over 70 carbon pricing initiatives are in place or scheduled worldwide, covering about 23% of global greenhouse gas emissions. The landscape is diverse:\n\n- **European Union ETS**: The world's largest, covering power, industry, and aviation. Prices have been €60–80/ton.\n- **China's national ETS**: Launched in 2021 covering the power sector. Prices are much lower (CNY 80–100, roughly $11–14/ton) but the system covers more absolute emissions than any other.\n- **Canada**: A federal carbon charge that rises annually, reaching C$80/ton in 2024 on a path to C$170 by 2030.\n- **United States**: No federal carbon price, but regional programs (RGGI, California cap-and-trade at $30–40/ton) and growing corporate internal carbon pricing.\n- **Emerging programs**: Latin America, Southeast Asia, and parts of Africa are developing carbon pricing mechanisms, often with World Bank support.\n\nThe trend is clearly toward broader coverage and higher prices, though the pace varies dramatically by region.",
+      "sourceRefs": ["05-global-carbon-pricing-landscape", "15-future-of-carbon-pricing"],
+      "quiz": [
+        {
+          "question": "Approximately what percentage of global greenhouse gas emissions are covered by carbon pricing as of 2025?",
+          "options": ["5%", "23%", "50%", "75%"],
+          "correctIndex": 1,
+          "explanation": "About 23% of global greenhouse gas emissions are covered by carbon pricing initiatives as of 2025, with coverage steadily expanding."
+        }
+      ]
+    },
+    {
+      "id": "business-implications",
+      "title": "What Carbon Pricing Means for Business",
+      "summary": "Carbon pricing directly affects business costs, investment decisions, and competitive dynamics. Companies in carbon-priced jurisdictions face higher costs for emissions-intensive activities, creating incentives to invest in efficiency, switch to cleaner energy, or redesign processes.\n\nMany large corporations now use **internal carbon pricing** — voluntarily putting a price on their own emissions to guide capital allocation decisions. Microsoft, for example, charges its business units an internal carbon fee. This helps companies prepare for future regulation and identify cost-effective reduction opportunities.\n\nThe **Task Force on Climate-related Financial Disclosures (TCFD)** and newer ISSB standards increasingly expect companies to assess their exposure to carbon pricing risk under different scenarios. For business decision-makers, the key questions are: How exposed is our cost structure to current or future carbon prices? What's our abatement cost curve? And are we positioned to benefit as competitors face rising carbon costs?",
+      "sourceRefs": ["07-carbon-pricing-and-business", "06-social-cost-of-carbon"],
+      "quiz": [
+        {
+          "question": "What is 'internal carbon pricing'?",
+          "options": [
+            "A government tax on corporate profits from fossil fuels",
+            "A company voluntarily putting a price on its own emissions to guide decisions",
+            "The cost of carbon capture and storage technology",
+            "A stock market index tracking carbon-intensive companies"
+          ],
+          "correctIndex": 1,
+          "explanation": "Internal carbon pricing is when a company voluntarily assigns a monetary value to its own greenhouse gas emissions to inform investment, procurement, and operational decisions — even in the absence of external regulation."
+        }
+      ]
+    },
+    {
+      "id": "equity-and-politics",
+      "title": "Equity, Revenue, and Political Challenges",
+      "summary": "Carbon pricing raises critical equity questions. Because energy costs consume a larger share of low-income household budgets, carbon pricing is inherently **regressive** — it hits poorer families harder. However, how the revenue is used can more than compensate: Canada returns most carbon-charge revenue directly to households as a quarterly rebate, making the bottom 80% of earners net beneficiaries.\n\nOther revenue options include funding clean energy programs (as RGGI states do), reducing other taxes, or directing investment to frontline communities disproportionately affected by pollution.\n\nPolitically, carbon pricing faces persistent headwinds. The cost is **visible** (people see it on energy bills) while the benefit is **diffuse** (a slightly less damaged climate decades from now). Australia introduced and then repealed a carbon price in 2014. France's yellow vest protests were partly triggered by fuel tax increases. The lesson: carbon pricing is more politically durable when revenue is visibly returned to citizens, implemented gradually, and supported by broad coalitions.",
+      "sourceRefs": ["08-revenue-recycling", "11-equity-and-distributional-impacts", "12-political-economy"],
+      "quiz": [
+        {
+          "question": "How does Canada address the regressive nature of its carbon charge?",
+          "options": [
+            "By exempting low-income households from the tax",
+            "By returning revenue as quarterly rebates to households",
+            "By using the revenue to lower income taxes",
+            "By providing free public transportation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Canada returns most carbon charge revenue directly to households as a quarterly Climate Action Incentive rebate, making the bottom 80% of earners net beneficiaries despite the carbon charge."
+        }
+      ]
+    },
+    {
+      "id": "does-it-work",
+      "title": "Does Carbon Pricing Actually Work?",
+      "summary": "The empirical evidence on carbon pricing effectiveness is growing, and the short answer is: **yes, but it's complicated**.\n\nBritish Columbia's carbon tax, introduced in 2008, is the most studied. Research suggests it reduced fuel consumption by 5–15% relative to the rest of Canada. The EU ETS, after early years of low prices due to over-allocation, has driven measurable emissions reductions since reforms tightened the cap — studies estimate roughly 10% reductions in covered sectors. RGGI has coincided with significant power-sector emissions declines in participating states, though researchers debate how much (15–20%) is attributable to the carbon price versus other factors like cheap natural gas and renewable energy growth.\n\nThe honest assessment: carbon pricing works as one tool among many. It's most effective when prices are high enough to change behavior ($40+/ton), when combined with complementary policies (clean energy standards, R&D support), and when designed to avoid loopholes. It is not a silver bullet, but no serious climate policy portfolio omits it.",
+      "sourceRefs": ["10-effectiveness-evidence", "15-future-of-carbon-pricing"],
+      "quiz": [
+        {
+          "question": "What emissions reduction has British Columbia's carbon tax been associated with?",
+          "options": [
+            "No measurable reduction",
+            "1–2% reduction in fuel consumption",
+            "5–15% reduction in fuel consumption",
+            "Over 50% reduction in fuel consumption"
+          ],
+          "correctIndex": 2,
+          "explanation": "Research on British Columbia's carbon tax, introduced in 2008, suggests it reduced fuel consumption by 5–15% relative to the rest of Canada — a meaningful but not transformative impact."
+        }
+      ]
+    }
+  ]
+}
