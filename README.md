@@ -84,17 +84,7 @@ This app requires a Node.js server (for the Claude API chat routes). Set the `AN
 
 ### Cloudflare Pages
 
-1. Push your repo to GitHub or GitLab
-2. Go to [Cloudflare Pages](https://pages.cloudflare.com/) and create a new project
-3. Connect your repository
-4. Set the build settings:
-   - **Build command:** `npm run build`
-   - **Build output directory:** `.next`
-   - **Node.js version:** 18 (or later)
-5. Add `ANTHROPIC_API_KEY` to the environment variables
-6. Click **Save and Deploy**
-
-Note: Cloudflare Pages supports Next.js via its Workers runtime. Check [Cloudflare's Next.js documentation](https://developers.cloudflare.com/pages/framework-guides/nextjs/) for the latest compatibility details.
+Cloudflare Pages requires the [OpenNext adapter](https://opennext.js.org/cloudflare) to serve Next.js apps — a plain `npm run build` won't work because Cloudflare doesn't natively understand Next.js's `.next` output format. See [Cloudflare's Next.js guide](https://developers.cloudflare.com/pages/framework-guides/nextjs/) for setup instructions. You will need to add `@opennextjs/cloudflare` and a `wrangler.jsonc` configuration file.
 
 ### Netlify
 
